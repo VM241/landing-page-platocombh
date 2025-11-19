@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platocom BH | Embreagens para Linha Pesada e Agrícola</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              plato: {
+                900: '#0f172a', // Dark Slate (Base)
+                800: '#1e3a8a', // Classic Industrial Blue
+                700: '#1d4ed8', // Brand Blue
+                600: '#2563eb', // Action Blue
+                500: '#3b82f6', // Highlight
+                accent: '#fbbf24', // Machinery Yellow/Gold (Caterpillar style for heavy machines)
+                rust: '#9a3412', // Detail accent
+              }
+            },
+            backgroundImage: {
+              'metal-pattern': "url('https://www.transparenttextures.com/patterns/carbon-fibre.png')",
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-800 antialiased selection:bg-plato-700 selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

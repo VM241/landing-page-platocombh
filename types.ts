@@ -1,0 +1,20 @@
+import { LucideIcon } from 'lucide-react';
+
+export interface ServiceItem {
+  title: string;
+  description: string;
+  icon: LucideIcon;
+  features: string[];
+}
+
+export interface Testimonial {
+  name: string;
+  company: string;
+  content: string;
+  image: string;
+}
+
+export interface NavLink {
+  label: string;
+  href: string;
+}
